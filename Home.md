@@ -1,1 +1,1 @@
-Welcome to the afLib-ArduinoSTM32 wiki!
+Please refer to the main afLib wiki at https://github.com/aferodeveloper/afLib/wiki
